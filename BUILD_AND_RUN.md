@@ -64,8 +64,12 @@ The Qt for Python source archive also covers Shiboken. No local Qt/PySide source
 patches were introduced by CurveTrace's packaging work. Included third-party
 sources/licenses retain their own terms.
 
-The source kit must be published and its URL added to the application before
-this is reported as a completed source-delivery path. A source kit has no
+The unchanged source archives were published on 2026-11-27 KST at
+https://github.com/Dancingbrushlabs/curvetrace-third-party/releases/tag/qt-6.11.1-windows-x64.
+GitHub's recorded SHA-256 digests match SHA256SUMS.txt for all four archives.
+Application notice sources link to this repository and release; revised package
+installation and recipient workflow verification remain separate checks.
+A source kit has no
 CurveTrace private key, customer project, license file, signing certificate or
 support history. It is not a copy of CurveTrace's proprietary application code.
 

@@ -1,5 +1,5 @@
 {
-  "status": "prepared-for-publication",
+  "status": "source-inventory",
   "repository_url": "https://github.com/Dancingbrushlabs/curvetrace-third-party",
   "release_url": "https://github.com/Dancingbrushlabs/curvetrace-third-party/releases/tag/qt-6.11.1-windows-x64",
   "python": "3.13.7",

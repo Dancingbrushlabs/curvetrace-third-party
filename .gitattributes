@@ -1,0 +1,3 @@
+# Preserve the original bytes of upstream legal texts on every platform.
+notices/** -text -whitespace
+SHA256SUMS.txt text eol=lf

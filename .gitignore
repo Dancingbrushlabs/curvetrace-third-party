@@ -1,0 +1,9 @@
+*.zip
+*.pem
+*.key
+*.pfx
+*.ctlicense
+*.enc
+.venv/
+__pycache__/
+build/

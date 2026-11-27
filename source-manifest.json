@@ -1,0 +1,212 @@
+{
+  "status": "prepared-for-publication",
+  "repository_url": "https://github.com/Dancingbrushlabs/curvetrace-third-party",
+  "release_url": "https://github.com/Dancingbrushlabs/curvetrace-third-party/releases/tag/qt-6.11.1-windows-x64",
+  "python": "3.13.7",
+  "qt": "6.11.1",
+  "qt_build": "Qt 6.11.1 (x86_64-little_endian-llp64 shared (dynamic) release build; by MSVC 2022) [Python limited API run time: 3.13.7 built: 3.10.0]",
+  "packages": {
+    "PySide6": "6.11.1",
+    "PySide6-Essentials": "6.11.1",
+    "PySide6-Addons": "6.11.1",
+    "shiboken6": "6.11.1",
+    "pyinstaller": "6.21.0"
+  },
+  "archives": [
+    {
+      "version": "6.11.1",
+      "url": "https://codeload.github.com/qt/qtbase/zip/refs/tags/v6.11.1",
+      "archive_sha256": "cdf0b6d7da0181d350c2c5ec96a42ba89c2daa2af56e37c58ead19300abc8c08",
+      "file": "sources/qtbase-6.11.1.zip"
+    },
+    {
+      "version": "6.11.1",
+      "url": "https://codeload.github.com/qt/qtsvg/zip/refs/tags/v6.11.1",
+      "archive_sha256": "bf01ece48912ed450a636ae54dbf48f301b8c7e135479ee6387e12859e7c8472",
+      "file": "sources/qtsvg-6.11.1.zip"
+    },
+    {
+      "version": "6.11.1",
+      "url": "https://codeload.github.com/qt/qtimageformats/zip/refs/tags/v6.11.1",
+      "archive_sha256": "94ffc17b824a0f2ca5d073787dbc9714db780bc71db7b96d343220c95bd8ea54",
+      "file": "sources/qtimageformats-6.11.1.zip"
+    },
+    {
+      "version": "6.11.1",
+      "url": "https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.11.1-src/pyside-setup-everywhere-src-6.11.1.zip",
+      "archive_sha256": "d9f2e86726a1f6d756323be74a890786aa546d5e8fa457ced3117f4418a5388b",
+      "file": "sources/pyside-setup-6.11.1.zip"
+    }
+  ],
+  "binaries": [
+    {
+      "file": "_internal/PySide6/MSVCP140.dll",
+      "sha256": "708dd7bbc7bd23bce9e93f7837a70c2dd7ad55cff43801e92c0f7fcd7dda47cd"
+    },
+    {
+      "file": "_internal/PySide6/MSVCP140_1.dll",
+      "sha256": "b2113956aa3fcb9decfe65be1ee7829f8e3ae0899633ae89fe04888ada201594"
+    },
+    {
+      "file": "_internal/PySide6/MSVCP140_2.dll",
+      "sha256": "1b806b427ffb573deff8478cf6fe336465fe2c67e0919bb95f452b6f31d25736"
+    },
+    {
+      "file": "_internal/PySide6/opengl32sw.dll",
+      "sha256": "4a7d90f91fdecb5df7b426bc2d05974b8d7ffa450af2d1f93f3eca05800718da"
+    },
+    {
+      "file": "_internal/PySide6/plugins/generic/qtuiotouchplugin.dll",
+      "sha256": "1ee2810eef83dbb2740d4f796f8149dc5752ffd3dd60e39796a9a4d6a6a0ae38"
+    },
+    {
+      "file": "_internal/PySide6/plugins/iconengines/qsvgicon.dll",
+      "sha256": "dd60826f1959faa7ea137e00959717450da9f2e0c151054daeff1e9d1226fab2"
+    },
+    {
+      "file": "_internal/PySide6/plugins/imageformats/qgif.dll",
+      "sha256": "8b8dea2abaed333f1fbbdf3c8867ceb6040722c88a1fb81ea451f8b8bc9e8ee0"
+    },
+    {
+      "file": "_internal/PySide6/plugins/imageformats/qicns.dll",
+      "sha256": "6a5aed435989d54234c16581e66f6a59137bfccd180565a217a8676bcda6dc8d"
+    },
+    {
+      "file": "_internal/PySide6/plugins/imageformats/qico.dll",
+      "sha256": "f81378dd51392ff0d3ae094d5e59dfc4fa664a0ef4d756d6ed40584f90af2758"
+    },
+    {
+      "file": "_internal/PySide6/plugins/imageformats/qjpeg.dll",
+      "sha256": "97af9ceaf3ebefefeb7aede27ae07b73ae1d2ed479427beebf61c58654361d43"
+    },
+    {
+      "file": "_internal/PySide6/plugins/imageformats/qsvg.dll",
+      "sha256": "d4100055c3a4d6c1bca5e303e3d2049bde54d4e916442ee0a3e9b4dfa7d416fc"
+    },
+    {
+      "file": "_internal/PySide6/plugins/imageformats/qtga.dll",
+      "sha256": "50f0e6ff9b7fca9386ccad52eb5e83466774e6282c9532b03b11e5a64951dffb"
+    },
+    {
+      "file": "_internal/PySide6/plugins/imageformats/qtiff.dll",
+      "sha256": "087a3425962e838c35c9073bdf8de13712466e9b9590717666af7839db068dba"
+    },
+    {
+      "file": "_internal/PySide6/plugins/imageformats/qwbmp.dll",
+      "sha256": "28a6447d44169acbf2eab38c475dc0aa9e32abb3f29f72257726497353b9bf63"
+    },
+    {
+      "file": "_internal/PySide6/plugins/imageformats/qwebp.dll",
+      "sha256": "3e2bf546a3885cbe3e2b64058b1c58377d3c8822f51b37ba967f61e8054d7719"
+    },
+    {
+      "file": "_internal/PySide6/plugins/networkinformation/qnetworklistmanager.dll",
+      "sha256": "aeef84e74d3114f62f4650305b403ef9f81e8c05bc67c86683d999c5c1243926"
+    },
+    {
+      "file": "_internal/PySide6/plugins/platforms/qdirect2d.dll",
+      "sha256": "f099af483b0d71a6a028bc15ad98a407e4c820400e6626cdc8e66b5f5e4cfed2"
+    },
+    {
+      "file": "_internal/PySide6/plugins/platforms/qminimal.dll",
+      "sha256": "97d81b9ee7cbbeb68e46eefce24d4b929b7a24cc646cebe3d4d03e2734f97935"
+    },
+    {
+      "file": "_internal/PySide6/plugins/platforms/qoffscreen.dll",
+      "sha256": "426266e8ba0ea07c416616ad9973702fe126d4559cb2ee11e1c9bdbae85ba755"
+    },
+    {
+      "file": "_internal/PySide6/plugins/platforms/qwindows.dll",
+      "sha256": "54d736de022f707e9f7f555e4c9f9e993253cd5b0ee2364e6a9458c180828c42"
+    },
+    {
+      "file": "_internal/PySide6/plugins/styles/qmodernwindowsstyle.dll",
+      "sha256": "9af96b09ebaf7ff13e22c70bf69b9c3f226f069375d1a9f9efd63e944e43f5fb"
+    },
+    {
+      "file": "_internal/PySide6/plugins/tls/qcertonlybackend.dll",
+      "sha256": "45b9f59593a1567f7d6725ddfa53f667f8f26b7795b1e2d0e1080a4025bafc02"
+    },
+    {
+      "file": "_internal/PySide6/plugins/tls/qopensslbackend.dll",
+      "sha256": "c7222880a7defe7a5c84f5871cdc7e34df22f3de6646026683042fab5c22b561"
+    },
+    {
+      "file": "_internal/PySide6/plugins/tls/qschannelbackend.dll",
+      "sha256": "d09487a64be0e1d4545a8230e7fe05d163375610adf175407a6742944f16deb9"
+    },
+    {
+      "file": "_internal/PySide6/pyside6.abi3.dll",
+      "sha256": "d4072be872b31f3748de5e6c28cb2976dafbf063d3ccfa38e5dabda29babcdaf"
+    },
+    {
+      "file": "_internal/PySide6/Qt6Core.dll",
+      "sha256": "65fe6224b6c47a15b058738031d31dce9928c4d7a58e1b8db6434f6f5cddd702"
+    },
+    {
+      "file": "_internal/PySide6/Qt6Gui.dll",
+      "sha256": "cd071161ad325ff2de92b0e33d71334ef20712544796949623ce92dfb3957e90"
+    },
+    {
+      "file": "_internal/PySide6/Qt6Network.dll",
+      "sha256": "dfd0dd852274a5fe9b3c7d2dd9fffe7e2117d28c10fc862174d6675d42395177"
+    },
+    {
+      "file": "_internal/PySide6/Qt6Svg.dll",
+      "sha256": "a7352e8062d02e2108e37db4050fb3315d3c03c7d36acdc24b98b9a6c129c1de"
+    },
+    {
+      "file": "_internal/PySide6/Qt6Widgets.dll",
+      "sha256": "5a9f37dedd3dc5bcc1a4bb8ea919c49fc62df751a1450accc34379eb6710eab6"
+    },
+    {
+      "file": "_internal/PySide6/QtCore.pyd",
+      "sha256": "be52341a5df1f76ecca2fb1e94eb429dfa46f0b659ed6536f25119b565b21ea8"
+    },
+    {
+      "file": "_internal/PySide6/QtGui.pyd",
+      "sha256": "f0549716b10a8b4fbd5c6c041f36af215223809f919f4c4722d44cc199d5c593"
+    },
+    {
+      "file": "_internal/PySide6/QtNetwork.pyd",
+      "sha256": "3953a86c9545ad8fa1cf1dec27085dd357838464cd6e2131c9963caad6234b67"
+    },
+    {
+      "file": "_internal/PySide6/QtWidgets.pyd",
+      "sha256": "85cb6c2181b4b09887a7d8507dd950844d1b8f74a9c4002c7b71169f75bf6fda"
+    },
+    {
+      "file": "_internal/PySide6/VCRUNTIME140.dll",
+      "sha256": "c6e841078cd352299a58925991e2552f7251b046253ba895b3ad50cd5cd32ec6"
+    },
+    {
+      "file": "_internal/PySide6/VCRUNTIME140_1.dll",
+      "sha256": "b322e382ea249b50009f14a9a71ad16729eb6e4b58a8d3b3be6ac66ea6342a22"
+    },
+    {
+      "file": "_internal/shiboken6/MSVCP140.dll",
+      "sha256": "005f2324c7ff79bbe9a44992b0708abb4c871bd24bcc7a34aca5eab4439c1f4a"
+    },
+    {
+      "file": "_internal/shiboken6/Shiboken.pyd",
+      "sha256": "0e2c5318c5ac60a016a12230bbb1f6a9d990c45cbf4a7c4af24aefb5ab7dc40a"
+    },
+    {
+      "file": "_internal/shiboken6/shiboken6.abi3.dll",
+      "sha256": "47f4f9b44c95037565dd14f4be04f350f20c53c05483b750e0be867c39a7441e"
+    },
+    {
+      "file": "_internal/shiboken6/VCRUNTIME140.dll",
+      "sha256": "8d9c679c825c5fff298d66c41af30f35c289fc101868dfc9635547bada0daba6"
+    },
+    {
+      "file": "_internal/shiboken6/VCRUNTIME140_1.dll",
+      "sha256": "e4d7ea5f4f4ff6d0c208e693853617cdef0ad71cfe5dd5c3ae16c8a6b64c18ea"
+    }
+  ],
+  "limitations": [
+    "Original vendor wheel build logs/CMakeCache unavailable",
+    "Independent modified-library source rebuild not performed",
+    "Store-wide recipient run route not fully validated"
+  ]
+}

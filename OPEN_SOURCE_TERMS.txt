@@ -1,0 +1,23 @@
+CurveTrace - Open-source component terms
+
+Third-party components included with CurveTrace are licensed by their respective
+copyright holders under the licenses accompanying those components. Those
+licenses govern the relevant components, not the entire CurveTrace application.
+
+Notwithstanding any contrary provision in CurveTrace application terms,
+including any applicable standard application terms, nothing in those terms
+limits the rights granted by the licenses of the included open-source components.
+To the extent required by those licenses, you may modify, replace and relink the
+covered libraries, and reverse engineer the application for debugging changes
+to those libraries. Applicable open-source license terms prevail for their
+covered components in the event of a conflict.
+
+No separate CurveTrace permission, fee, activation key or publisher signing key
+is required to exercise rights granted by the component licenses. This notice
+does not impose additional conditions on those rights. Other terms concerning
+CurveTrace itself, including its CSV/LAS export licensing, continue to apply only
+to the extent consistent with applicable open-source licenses and law.
+
+Copyright and license texts: Help > Third-party Notices.
+Source/rebuild information: LGPL_INFORMATION.txt in the same notice folder.
+Contact: support.curvetrace@gmail.com
